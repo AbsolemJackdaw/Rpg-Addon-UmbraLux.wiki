@@ -7,7 +7,7 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Latest Download
 
-[Download 1.10.2]() version 1 (currently unavailable)
+[Download 1.10.2](http://adf.ly/1eJrzf) version 1 _(requires rpg inventory v4)_
 
 
 ## Older Downloads
