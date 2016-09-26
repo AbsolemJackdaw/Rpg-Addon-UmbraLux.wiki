@@ -9,5 +9,5 @@ Dark Leather is the Necromancer's leather of choice.
 
 ## Gilded Iron
 Iron alloyed with gold... the Paladin's craft of choice.  
-While likely inefficient in real life, Gilded Iron gives it the shine that paladin's use to repent creatures of the dark.
+While likely inefficient in real life, Gilded Iron gives it the shine that paladin's use to repent creatures of the dark.  
 ![](http://i.imgur.com/ViA3hca.png)
