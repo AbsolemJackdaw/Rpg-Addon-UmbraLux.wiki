@@ -6,7 +6,7 @@ This is an Addon for Rpg Inventory ! get Rpg Inventory [here](https://github.com
 You can use the Sidebar to find info on specific Items.
 
 or start exploring here :  
-[Classes]()  
-[Items]()
+[Classes](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Classes)  
+[Items](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Items)
 
-[Download]()
+[Download](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Download)
