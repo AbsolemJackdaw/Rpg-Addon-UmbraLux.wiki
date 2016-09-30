@@ -7,7 +7,9 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Latest Download
 
+1.10.2 [Download]() version 2 _(requires [SubLib](https://github.com/ArtixAllMighty/SubLib/wiki))_
+
+
+## Older Downloads  
+
 [Download 1.10.2](http://adf.ly/1eJrzf) version 1 _(requires rpg inventory v4)_
-
-
-## Older Downloads
