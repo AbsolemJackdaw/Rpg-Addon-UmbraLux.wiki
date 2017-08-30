@@ -1,3 +1,4 @@
+![](https://camo.githubusercontent.com/64f487236cba25315c86bd659811d782d1b95eac/687474703a2f2f692e696d6775722e636f6d2f6f577a415156462e706e67)  
 
 In the hands of a Necromancer, this skull can __spawn up to 5 [zombie minions](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Minions)__ ! Use a right click on the nearest block to make it spawn in front of you.
 
