@@ -1,4 +1,3 @@
-#Umbra Calvariae
 
 In the hands of a Necromancer, this skull can __spawn up to 5 [zombie minions](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Minions)__ ! Use a right click on the nearest block to make it spawn in front of you.
 
