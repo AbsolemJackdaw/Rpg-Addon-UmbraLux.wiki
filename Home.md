@@ -6,7 +6,7 @@ They come paired with weapons and shields.
 
 Some of them are focused on pvp, some on pve. The mod is a great addition if you want to spice up your singleplayer game for combat against monsters, or a nice touch for roleplay in a multiplayer environement, both friendly and hostile ! 
 
-* Would you like to lead an army ? Are red and black your favourite colors ?  Are you found of the occult ? Maybe [Necromancer](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Necromancer) is the class to go for ! Turn your foes into your allies, and lead an army ofndead into battle against anyone you do not like !
+* Would you like to lead an army ? Are red and black your favourite colors ?  Are you found of the occult ? Maybe [Necromancer](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Necromancer) is the class to go for ! Turn your foes into your allies, and lead an army of undead into battle against anyone you do not like !
 * Do you loath the death ? Do you have a grudge against the occult ? Do you prefer bringing order and light into the world ? Is being a White shiney Knight more your sauce ? Start equipping that [Paladin](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki/Paladin) armor and smite your enemies or burn them to a crisp with your holy sword !
 
 or start exploring here :  
