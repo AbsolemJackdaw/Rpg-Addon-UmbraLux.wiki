@@ -1,4 +1,4 @@
-# Gladius Lux
+![](https://camo.githubusercontent.com/cd85b33a37c8b229f0f90969fc596d7d1f2bd410/687474703a2f2f692e696d6775722e636f6d2f586748636759552e706e67)  
 
 Base damage : 11  
 attack speed : 1.6  
